@@ -1,0 +1,59 @@
+{
+  "id": "./",
+  "name": "云翼英语 · 英语私教平台",
+  "short_name": "云翼英语",
+  "description": "为飞机机电设备维修专业零基础学生设计的英语私教平台：24 周机务英语主线 + A 级备考支线 + AI 私教。不先背音标，每天 25 分钟。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#F4F0E6",
+  "theme_color": "#0B2A3F",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "今日航线",
+      "short_name": "今日",
+      "description": "查看今天的学习任务",
+      "url": "./index.html#/",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "单词航线",
+      "short_name": "单词",
+      "description": "开始今天的单词训练",
+      "url": "./index.html#/words",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "听读机舱",
+      "short_name": "听读",
+      "description": "盲听、跟读和录音",
+      "url": "./index.html#/listen",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

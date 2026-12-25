@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123B52"/>
+      <stop offset="0.55" stop-color="#0C2A3E"/>
+      <stop offset="1" stop-color="#071C2B"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0.1" y1="0.8" x2="0.9" y2="0.1">
+      <stop offset="0" stop-color="#F8F3E6"/>
+      <stop offset="1" stop-color="#F0D9A6"/>
+    </linearGradient>
+    <linearGradient id="wing2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#39B8B0"/>
+      <stop offset="1" stop-color="#83E0D5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.24" r="0.55">
+      <stop offset="0" stop-color="#F2B24B" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#F2B24B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <g transform="translate(58 58) scale(0.78)">
+    <g opacity="0.22" stroke="#D9EFEC" stroke-width="2" fill="none">
+      <path d="M68 378 C138 362 196 342 254 306"/>
+      <path d="M72 410 C154 397 226 370 292 330"/>
+      <path d="M100 446 C172 434 238 407 298 368"/>
+    </g>
+    <circle cx="386" cy="142" r="27" fill="#F2B24B"/>
+    <circle cx="386" cy="142" r="44" fill="none" stroke="#F2B24B" stroke-opacity="0.32" stroke-width="3"/>
+    <path d="M74 352 C148 264 247 171 394 108 C352 181 306 236 240 292 L358 258 C312 331 232 389 126 416 Z" fill="url(#wing)"/>
+    <path d="M279 240 C333 213 387 194 442 186 C405 236 357 278 297 311 Z" fill="url(#wing2)" opacity="0.95"/>
+    <path d="M180 316 C220 292 262 274 310 258" stroke="#0C2A3E" stroke-opacity="0.16" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M168 358 C211 336 250 322 293 309" stroke="#0C2A3E" stroke-opacity="0.12" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M82 448 H430" stroke="#7DD8CF" stroke-width="8" stroke-linecap="round" stroke-dasharray="3 26" opacity="0.9"/>
+  </g>
+</svg>
