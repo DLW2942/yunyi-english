@@ -2,7 +2,7 @@
   "id": "./",
   "name": "云翼英语 · 英语私教平台",
   "short_name": "云翼英语",
-  "description": "为飞机机电设备维修专业零基础学生设计的英语私教平台：24 周机务英语主线 + A 级备考支线 + AI 私教。不先背音标，每天 25 分钟。",
+  "description": "为飞机机电设备维修专业零基础学生设计的英语私教平台：24 周机务英语主线 + 私教老师（本地规则 + 可选 AI）+ 可选 A 级/词根/生词本/拓展词库。不先背音标，每天 25 分钟。",
   "lang": "zh-CN",
   "dir": "ltr",
   "start_url": "./index.html",
@@ -34,6 +34,13 @@
     }
   ],
   "shortcuts": [
+    {
+      "name": "私教老师",
+      "short_name": "私教",
+      "description": "看学情、排今天、讲句型、拆句子",
+      "url": "./index.html#/coach",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
     {
       "name": "今日航线",
       "short_name": "今日",

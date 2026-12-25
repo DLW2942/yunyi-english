@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "versionCode": 3,
+  "versionName": "3.0.0",
+  "publishedAt": "2026-12-25T15:59:56.883Z",
+  "notes": "v3.0.0 双端整合版：新增 Windows 电脑端（安装版）、局域网直连同步、GitHub 云同步（免费可选）、应用内检查更新/下载安装、完整设置页；整合豆包 v1.2 的 FSRS、数据总览、模考与长文精读、CSV 导入导出与拼读小抄；保留 A 级、私教、拓展词库、1,880 段离线音频。",
+  "apkPath": "yunyi-v3.0.0.apk",
+  "apkSha256": "f9573b062d34eea48f766871f08a62fb18aaa86622fd0fdb09179d846d948161",
+  "apkSize": 37119784,
+  "pc": {
+    "versionCode": 3,
+    "versionName": "3.0.0",
+    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v3.0.0/YunyiEnglish-PC-Setup-3.0.0.exe",
+    "notes": "Windows 电脑端 v3.0.0 安装版（内置局域网同步与更新服务）。"
+  }
+}
