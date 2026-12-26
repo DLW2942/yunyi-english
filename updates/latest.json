@@ -2,7 +2,7 @@
   "schema": 1,
   "versionCode": 4,
   "versionName": "3.1.0",
-  "publishedAt": "2026-12-26T05:33:20.482Z",
+  "publishedAt": "2026-12-26T05:46:44.838Z",
   "notes": "v3.1.0：按你的回答定制（30 分钟 × 每周 7 天、A 级 2027-06-10 倒计时与 30 天冲刺对齐）；FSRS 默认 + 固定间隔可选；GitHub 同步已预填私有仓库；荣耀 500/Android 17 录音权限诊断 + 原生录音兜底；PC 一键自动更新（下载 → SHA-256 校验 → 静默安装 → 自动重启）。",
   "apkPath": "yunyi-v3.1.0.apk",
   "apkSha256": "d06c9ffb0e78e11c8afb0a76f2c71621a68d922ed3e3ac547741ab51cc768cdb",
@@ -12,7 +12,7 @@
     "versionName": "3.1.0",
     "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v3.1.0/YunyiEnglish-PC-Setup-3.1.0.exe",
     "notes": "Windows 电脑端 v3.1.0 安装版：一键自动更新、30 分钟 × 7 天计划、A 级倒计时、录音修复、GitHub 同步预填。若从很长中文路径直接运行 NSIS 报错，请用 C:\\YunyiEnglish\\ 下的短路径副本。",
-    "size": 139820264,
-    "sha256": "e547740c71ff670a8f7966300f945735e01745a30e4d99008e01aceb8ee0c7f1"
+    "size": 139820153,
+    "sha256": "75bf82b4a4679e5619cf2ee3947d8b4f02251b103da36943dea08d5e6d9bf91e"
   }
 }
