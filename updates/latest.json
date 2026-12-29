@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 4,
-  "versionName": "3.1.0",
-  "publishedAt": "2026-12-26T05:46:44.838Z",
-  "notes": "v3.1.0：按你的回答定制（30 分钟 × 每周 7 天、A 级 2027-06-10 倒计时与 30 天冲刺对齐）；FSRS 默认 + 固定间隔可选；GitHub 同步已预填私有仓库；荣耀 500/Android 17 录音权限诊断 + 原生录音兜底；PC 一键自动更新（下载 → SHA-256 校验 → 静默安装 → 自动重启）。",
-  "apkPath": "yunyi-v3.1.0.apk",
-  "apkSha256": "d06c9ffb0e78e11c8afb0a76f2c71621a68d922ed3e3ac547741ab51cc768cdb",
-  "apkSize": 37127948,
+  "versionCode": 6,
+  "versionName": "4.1.0",
+  "publishedAt": "2026-12-29T18:39:08+08:00",
+  "notes": "v4.1：新增「A 级速记词表」——1454 个词条（词形 + 音标 + 词性 + 释义），可搜索、按首字母过滤、一键加入生词本。其余同 v4.0：162 天新概念课程主线、七步按顺序解锁、漏学顺延、A 级真题专项、机务专业词。",
+  "apkUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.1.0/yunyi-v4.1.0.apk",
+  "apkSha256": "121574c57e73791a84651f525a8e9b87c5b6862561e51cb455034df374f42d98",
+  "apkSize": 37479244,
   "pc": {
-    "versionCode": 4,
-    "versionName": "3.1.0",
-    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v3.1.0/YunyiEnglish-PC-Setup-3.1.0.exe",
-    "notes": "Windows 电脑端 v3.1.0 安装版：一键自动更新、30 分钟 × 7 天计划、A 级倒计时、录音修复、GitHub 同步预填。若从很长中文路径直接运行 NSIS 报错，请用 C:\\YunyiEnglish\\ 下的短路径副本。",
-    "size": 139820153,
-    "sha256": "75bf82b4a4679e5619cf2ee3947d8b4f02251b103da36943dea08d5e6d9bf91e"
+    "versionCode": 6,
+    "versionName": "4.1.0",
+    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.1.0/%E4%BA%91%E7%BF%BC%E8%8B%B1%E8%AF%AD-%E8%8B%B1%E8%AF%AD%E7%A7%81%E6%95%99%E5%B9%B3%E5%8F%B0-v4.1.0-Windows-Setup.exe",
+    "sha256": "57d59518f7ee70db63a6c15792b7fd0673a5e57b638a1f8ae7fd03a1cef61d8e",
+    "size": 194439511,
+    "notes": "Windows 电脑端 v4：课程主线 + 局域网同步 + 手机更新服务"
   }
 }

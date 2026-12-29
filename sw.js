@@ -2,7 +2,7 @@
  * App shell is precached; audio, fonts and hashed JS/CSS are cached on first use.
  * The Android app bundles the same assets locally, so it does not need this worker.
  */
-const VERSION = 'yunyi-v3.1.0';
+const VERSION = 'yunyi-v4.1.0';
 const PRECACHE = [
   './',
   './index.html',
@@ -33,12 +33,12 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Update manifests / APKs must always come from the network, never the SW cache.
 self.addEventListener('fetch', (event) => {
   const request = event.request;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  // Update manifests / APKs must always come from the network, never the SW cache.
   if (url.pathname.includes('/updates/')) return;
 
   if (request.mode === 'navigate') {
