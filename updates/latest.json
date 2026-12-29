@@ -2,17 +2,17 @@
   "schema": 1,
   "versionCode": 6,
   "versionName": "4.1.0",
-  "publishedAt": "2026-12-29T18:39:08+08:00",
-  "notes": "v4.1：新增「A 级速记词表」——1454 个词条（词形 + 音标 + 词性 + 释义），可搜索、按首字母过滤、一键加入生词本。其余同 v4.0：162 天新概念课程主线、七步按顺序解锁、漏学顺延、A 级真题专项、机务专业词。",
+  "publishedAt": "2026-12-29T18:49:30+08:00",
+  "notes": "v4.1：新增「A 级速记词表」——把你给的那本 A 级词汇书扫描件做成 1454 个词条的完整词表（词形 + 音标 + 词性 + 释义），可搜索、按首字母过滤、一键加入生词本。其余同 v4.0：162 天新概念课程主线、七步按顺序解锁、漏学顺延、A 级真题专项、机务专业词。上一版：v4 新概念课程主线：162 天按课表推进（新概念一册全册 + 二册语法主线 + 42 天 A 级冲刺）。每天七步强制按顺序解锁：昨日复盘 → 今日单词 → 课文精读 → 语法精讲 → 句型操练 → 机务专业词 → 今日测验；漏学一天不会打乱后面的内容，整体顺延；测验 60 分才算过关。新增课程地图、课程设置、A 级真题专项与机务专业词。",
   "apkUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.1.0/yunyi-v4.1.0.apk",
-  "apkSha256": "121574c57e73791a84651f525a8e9b87c5b6862561e51cb455034df374f42d98",
-  "apkSize": 37479244,
+  "apkSha256": "f378c3f3e62c6c82696f52673f4d2d910b7e49f163be478fb99328296ef28364",
+  "apkSize": 37479252,
   "pc": {
     "versionCode": 6,
     "versionName": "4.1.0",
     "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.1.0/yunyi-v4.1.0-PC-Setup.exe",
-    "sha256": "57d59518f7ee70db63a6c15792b7fd0673a5e57b638a1f8ae7fd03a1cef61d8e",
-    "size": 194439511,
+    "sha256": "e28d28bfc0af95e830c84bb1cd59257e38e174e521f761e97e43554d50d4fd62",
+    "size": 194439668,
     "notes": "Windows 电脑端 v4：课程主线 + 局域网同步 + 手机更新服务"
   }
 }
