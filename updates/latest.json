@@ -10,7 +10,7 @@
   "pc": {
     "versionCode": 6,
     "versionName": "4.1.0",
-    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.1.0/%E4%BA%91%E7%BF%BC%E8%8B%B1%E8%AF%AD-%E8%8B%B1%E8%AF%AD%E7%A7%81%E6%95%99%E5%B9%B3%E5%8F%B0-v4.1.0-Windows-Setup.exe",
+    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.1.0/yunyi-v4.1.0-PC-Setup.exe",
     "sha256": "57d59518f7ee70db63a6c15792b7fd0673a5e57b638a1f8ae7fd03a1cef61d8e",
     "size": 194439511,
     "notes": "Windows 电脑端 v4：课程主线 + 局域网同步 + 手机更新服务"
