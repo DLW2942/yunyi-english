@@ -2,17 +2,17 @@
   "schema": 1,
   "versionCode": 7,
   "versionName": "4.2.0",
-  "publishedAt": "2026-12-29T20:19:00+08:00",
+  "publishedAt": "2026-12-29T20:42:59+08:00",
   "notes": "v4.2 大更新（课程学习页重做）：① 昨日复盘改成艾宾浩斯 7 档记忆曲线，D+2 / D+4 / D+7 / D+15 / D+30 / D+60 / D+120 到期才出现，错过的词自动优先插队；② 每个单词配 1–3 条教材真实例句，例句里点任意单词就能看释义，并可直接加进生词本；③ 听力、阅读素材换成完整句子；④ 测验改成四选一 + 做完立刻给解析 + 交卷看分（60 分过关）；⑤ 冲刺阶段新增限时全真模考（5 题 6 分钟，交卷出解析）。其余同 v4.1：162 天新概念课程主线、七步按顺序解锁、漏学顺延、A 级速记词表 1454 词、A 级真题专项、机务专业词 14 单元。",
   "apkUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.2.0/yunyi-v4.2.0.apk",
-  "apkSha256": "67dbcd49b0cc4fdd00b5460f795dc64234bd08f5dbf79c82d03309eccc93308e",
-  "apkSize": 37728464,
+  "apkSha256": "91f5d3f8db26f36d1143cfb9e246fc785c475f97c12265bdccafa55dc49e9ef0",
+  "apkSize": 37728712,
   "pc": {
     "versionCode": 7,
     "versionName": "4.2.0",
     "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.2.0/yunyi-v4.2.0-PC-Setup.exe",
-    "sha256": "2145a5113930f7a41e8b86c62ea8aa0963641a520a9452d9a2d02405169ec795",
-    "size": 221943200,
-    "notes": "Windows 电脑端 v4.2：课程学习页改版 + 局域网同步 + 手机更新服务"
+    "sha256": "a641c7684820e3852859106f660b14f8e181335c0d7d37fdb8cde75fb434c3f2",
+    "size": 221943702,
+    "notes": "Windows 电脑端 v4：课程主线 + 局域网同步 + 手机更新服务"
   }
 }
