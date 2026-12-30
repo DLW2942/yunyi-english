@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 8,
-  "versionName": "4.3.0",
-  "publishedAt": "2026-12-29T13:50:52+00:00",
-  "notes": "v4.3 更新（复盘与内容）：① 复盘按艾宾浩斯 7 档重做，到期/热身/错词三线合一，题型轮换（认词、听音选义、中译英、选词填空、听写拼写），答完出正确率与弱词清单；② 每个生词例句扩到 4 条（教材原句 + 两条自编生活/机务场景），每句可听，句子里点任意单词可查释义并一键加生词本；③ 今日测验题干全部改写成明确动作（「看这个单词，选出它的中文意思」），题型徽章标明方向，句子题带朗读；④ 新增 A 级三周冲刺页（21 天清单、每日任务、应试要点）；⑤ 每天课程结束加「睡前速览」，按遗忘曲线把当天词再扫一遍，课程主页可回看今日总结。其余同 v4.2。",
-  "apkUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.3.0/yunyi-v4.3.0.apk",
-  "apkSha256": "cffd80439aa8e49191fc47cb83ce1ef852c799e188f43f83118fe954918453c0",
-  "apkSize": 37826092,
+  "versionCode": 9,
+  "versionName": "4.3.1",
+  "publishedAt": "2026-12-30T13:57:52+00:00",
+  "notes": "v4.3.1 更新（全站可点词与排版修复）：① 全站英文句子（课程精读、机务句型与案例、阅读长文与题干、听力字幕、单词例句、测验题干与解析、写作范文、速记卡）里的任意单词都能点开看音标释义，一键加入生词本；② 修复手机端阅读小测/每日测验选项被压成两字竖排的样式串味问题。其余同 v4.3。",
+  "apkUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.3.1/yunyi-v4.3.1.apk",
+  "apkSha256": "2de657124949bc6960c58d11b6ab6c42160297b7f2d79c975fce088e15a50adf",
+  "apkSize": 37826488,
   "pc": {
-    "versionCode": 8,
-    "versionName": "4.3.0",
-    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.3.0/yunyi-v4.3.0-PC-Setup.exe",
-    "sha256": "b524071bfd2049dc418b22aaffb59448c5ab582ca522de0fbcaaa62dfd975d33",
-    "size": 249527529,
+    "versionCode": 9,
+    "versionName": "4.3.1",
+    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.3.1/yunyi-v4.3.1-PC-Setup.exe",
+    "sha256": "2c1a46261f930cd38f25e231e4ffa4cf84671b8c94ace934533d690556be68fa",
+    "size": 141051001,
     "notes": "Windows 电脑端 v4：课程主线 + 局域网同步 + 手机更新服务"
   }
 }
