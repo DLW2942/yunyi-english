@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "versionCode": 9,
-  "versionName": "4.3.1",
-  "publishedAt": "2026-12-30T13:57:52+00:00",
-  "notes": "v4.3.1 更新（全站可点词与排版修复）：① 全站英文句子（课程精读、机务句型与案例、阅读长文与题干、听力字幕、单词例句、测验题干与解析、写作范文、速记卡）里的任意单词都能点开看音标释义，一键加入生词本；② 修复手机端阅读小测/每日测验选项被压成两字竖排的样式串味问题。其余同 v4.3。",
-  "apkUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.3.1/yunyi-v4.3.1.apk",
-  "apkSha256": "2de657124949bc6960c58d11b6ab6c42160297b7f2d79c975fce088e15a50adf",
-  "apkSize": 37826488,
+  "versionCode": 10,
+  "versionName": "4.3.2",
+  "publishedAt": "2026-12-30T15:04:07+00:00",
+  "notes": "v4.3.2 更新（固定地址 + 快下载）：① 手机端「设置 → 电脑同步」新增「自动查找电脑」，点一下自动发现同一 Wi-Fi 下的电脑并填好地址，不用再记会变的 IP；② 电脑端「设置 → 电脑端服务」新增「固定地址」块，给出可一键复制的固定 IP 命令与还原命令，把地址永久钉住；③ 更新包改为多源 + 分片并发下载：优先从电脑局域网取（同一 Wi-Fi 下通常几秒到十几秒），其次直连、再走免费 GitHub 镜像，支持断点分段重试，下完必须 SHA-256 一致才安装；④ 下载界面显示实时速度（MB/s）与预计剩余秒数，PC 端一键更新同样受益（134MB 安装包不再要一小时）。",
+  "apkUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.3.2/yunyi-v4.3.2.apk",
+  "apkSha256": "b109ee548dcc07eeb8a42e9a05175247076ebea92ac49f310456b9890340a980",
+  "apkSize": 37833012,
   "pc": {
-    "versionCode": 9,
-    "versionName": "4.3.1",
-    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.3.1/yunyi-v4.3.1-PC-Setup.exe",
-    "sha256": "2c1a46261f930cd38f25e231e4ffa4cf84671b8c94ace934533d690556be68fa",
-    "size": 141051001,
+    "versionCode": 10,
+    "versionName": "4.3.2",
+    "installerUrl": "https://github.com/DLW2942/yunyi-english/releases/download/v4.3.2/yunyi-v4.3.2-PC-Setup.exe",
+    "sha256": "86a44e50de0decdb09901986575876d7300069366f3e215c86a47934ff05f5cf",
+    "size": 141063595,
     "notes": "Windows 电脑端 v4：课程主线 + 局域网同步 + 手机更新服务"
   }
 }
